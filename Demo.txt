@@ -1,1 +1,2 @@
 We are practicing Git
+Shenba is educating on Git
